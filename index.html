@@ -4930,6 +4930,27 @@ function headwordFormMatches(formStr, gotWords, gotSet) {
   if (segments.length <= 1) return singleFormMatches(formStr, gotWords, gotSet);
   return segments.every(seg => singleFormMatches(seg, gotWords, gotSet));
 }
+// 中翻英考的從來不是「grandpa 還是 grandfather」這種題目要考的目標單字
+// 以外的稱謂用詞，但逐字完全比對會把這類口語／正式說法的差異也當成
+// 答錯（例如 grandpa/grandfather、mom/mother），回報過好幾次都是這種
+// 情況。乾脆收錄這幾組最常見、意思完全對等、沒有模糊空間的稱謂同義詞，
+// 當成同一個字處理，不是放寬一般的同義詞代換（那種還是會被判錯）。
+const WORD_SYNONYM_GROUPS = [
+  ["grandpa", "grandfather", "granddad", "grandad"],
+  ["grandma", "grandmother", "granny", "grandmom"],
+  ["mom", "mum", "mommy", "mummy", "mother"],
+  ["dad", "daddy", "father", "papa"]
+];
+const WORD_SYNONYM_MAP = {};
+WORD_SYNONYM_GROUPS.forEach(group => {
+  const groupSet = new Set(group);
+  group.forEach(w => { WORD_SYNONYM_MAP[w] = groupSet; });
+});
+function wordsEquivalent(a, b) {
+  if (a === b) return true;
+  const group = WORD_SYNONYM_MAP[a];
+  return !!group && group.has(b);
+}
 function checkTranslateAnswer(input, word, answerEn) {
   const typed = (input || "").trim();
   if (!typed) return false;
@@ -4939,9 +4960,9 @@ function checkTranslateAnswer(input, word, answerEn) {
   // 完全正確，不然即使整句翻得再通順，也沒有真的練習到這個單字
   const hasTargetWord = translateHeadwordForms(word).some(f => headwordFormMatches(f, gotWords, gotSet));
   if (!hasTargetWord) return false;
-  // 跟參考答案逐字（含虛詞）完全一致才算對，見上方說明
+  // 跟參考答案逐字（含虛詞）完全一致才算對，但「稱謂同義詞」例外，見上方說明
   const targetWords = transcriptWordsClient(answerEn);
-  return targetWords.length === gotWords.length && targetWords.every((w, i) => w === gotWords[i]);
+  return targetWords.length === gotWords.length && targetWords.every((w, i) => wordsEquivalent(w, gotWords[i]));
 }
 function TranslateCard({ word, question, onResult, progress, onAddCustomWord }) {
   const [input, setInput] = useState("");
