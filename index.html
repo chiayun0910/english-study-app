@@ -831,6 +831,15 @@ function EnglishStudyApp({
   });
   const [showMistakePanel, setShowMistakePanel] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  // 讀取雲端進度如果失敗（網路不穩、暫時連不上 Firestore…），progress
+  // 會停留在 useState 預設的「空白」狀態。這個狀態本身只是暫時顯示用，
+  // 很危險的地方在於：只要畫面繼續往下跑、任何一次 saveProgress 被呼叫，
+  // 就會把這份空白資料整個覆蓋寫回雲端，真正的紀錄就被洗掉了（這正是
+  // 「沒有按重置，紀錄卻全部不見」這類回報的真正成因）。用這個旗標擋住：
+  // 讀取沒有成功確認過（不管是讀到真實資料、還是確認這個帳號本來就是
+  // 新帳號）之前，禁止任何寫入雲端的動作。
+  const [progressReady, setProgressReady] = useState(false);
+  const [loadFailed, setLoadFailed] = useState(false);
   const [showOnboarding, setShowOnboarding] = useState(false);
   useEffect(() => {
     // 進度載入完成後，如果這個帳號從沒看過使用導覽，自動跳出來一次；
@@ -864,52 +873,83 @@ function EnglishStudyApp({
     }, 8000);
     return () => clearInterval(keepAlive);
   }, []);
+  const [loadAttempt, setLoadAttempt] = useState(0); // 讓「重試」按鈕可以重新觸發下面這個 effect
   useEffect(() => {
+    let cancelled = false;
     (async () => {
-      try {
-        const parsed = await loadProgressFromCloud(user.uid);
-        if (parsed) {
-          const merged = {
-            stamps: {},
-            wordStats: {},
-            mistakes: {},
-            reviewLog: {},
-            dailyStamps: {},
-            dailyMistakes: {},
-            learnedWords: {},
-            dailyLearnedWords: {},
-            onboarded: false,
-            customWords: [],
-            dailyResetDate: "",
-            ...parsed
-          };
-          const reset = ensureDailyReset(merged);
-          setProgress(reset);
-          if (reset !== merged) {
-            // 換日了，把重置後的狀態立刻存回去，避免只停留在記憶體裡
-            try {
-              await saveProgressToCloud(user.uid, reset);
-            } catch (e) {
-              // ignore
+      // 讀取失敗時重試幾次（間隔拉長），網路暫時不穩大多數情況下這樣就夠了，
+      // 只有連續失敗才會真的進到「讀取失敗」畫面，不會輕易放棄
+      const MAX_RETRIES = 3;
+      for (let attempt = 1; attempt <= MAX_RETRIES; attempt++) {
+        try {
+          const parsed = await loadProgressFromCloud(user.uid);
+          if (cancelled) return;
+          if (parsed) {
+            const merged = {
+              stamps: {},
+              wordStats: {},
+              mistakes: {},
+              reviewLog: {},
+              dailyStamps: {},
+              dailyMistakes: {},
+              learnedWords: {},
+              dailyLearnedWords: {},
+              onboarded: false,
+              customWords: [],
+              dailyResetDate: "",
+              ...parsed
+            };
+            const reset = ensureDailyReset(merged);
+            setProgress(reset);
+            if (reset !== merged) {
+              // 換日了，把重置後的狀態立刻存回去，避免只停留在記憶體裡
+              try {
+                await saveProgressToCloud(user.uid, reset);
+              } catch (e) {
+                // ignore
+              }
             }
           }
+          // 不管 parsed 是真的有資料、還是 null（這個帳號本來就還沒有任何
+          // 進度文件，例如第一次登入），走到這裡都代表「讀取」這個動作本身
+          // 確實成功了，progress 狀態可以信任，可以開放存檔了
+          setProgressReady(true);
+          setLoadFailed(false);
+          setLoaded(true);
+          return;
+        } catch (e) {
+          console.error(`load progress error (attempt ${attempt}/${MAX_RETRIES})`, e);
+          if (attempt < MAX_RETRIES) {
+            await new Promise(r => setTimeout(r, 800 * attempt));
+          }
         }
-      } catch (e) {
-        // 讀取失敗（例如尚未有任何進度文件），忽略即可
-        console.error("load progress error", e);
-      } finally {
+      }
+      // 重試幾次都失敗：絕對不能讓畫面繼續往下跑，不然使用者一操作、
+      // 一存檔，就會把這份「其實沒讀到」的空白進度整個覆蓋寫回雲端，
+      // 把真正的紀錄洗掉——寧可卡在錯誤畫面，也不要悄悄洗掉資料
+      if (!cancelled) {
+        setLoadFailed(true);
         setLoaded(true);
       }
     })();
-  }, [user.uid]);
+    return () => { cancelled = true; };
+  }, [user.uid, loadAttempt]);
   const saveProgress = useCallback(async next => {
+    // 最後一道防線：如果雲端進度還沒確認讀取成功過（progressReady），
+    // 絕對不要把現在記憶體裡的狀態寫回雲端——那很可能只是初始的空白
+    // 預設值，寫回去就會把雲端真正的紀錄覆蓋掉。正常情況下使用者要等
+    // 到讀取完成才能開始操作，理論上不會走到這裡，這裡只是多一層保險。
+    if (!progressReady) {
+      console.error("saveProgress 被擋下：progress 尚未確認讀取成功，拒絕寫入雲端", next);
+      return;
+    }
     setProgress(next);
     try {
       await saveProgressToCloud(user.uid, next);
     } catch (e) {
       console.error("save error", e);
     }
-  }, [user.uid]);
+  }, [user.uid, progressReady]);
   const markStamp = (unitId, activityKey, scoreInfo) => {
     // 換日了先做每日重置，避免深夜跨到凌晨後 dailyStamps 沒清到
     const base = ensureDailyReset(progress);
@@ -1836,7 +1876,17 @@ function EnglishStudyApp({
     onClick: onLogout
   }, "登出")), !loaded ? /*#__PURE__*/React.createElement("div", {
     className: "empty-note"
-  }, "載入進度中…") : screen.view === "home" ? /*#__PURE__*/React.createElement(EditionPicker, {
+  }, "載入進度中…") : loadFailed ? /*#__PURE__*/React.createElement("div", {
+    className: "empty-note", style: { padding: "32px 20px" }
+  }, /*#__PURE__*/React.createElement("div", { style: { marginBottom: 12 } },
+    "讀取學習進度失敗，請檢查網路連線。"),
+    /*#__PURE__*/React.createElement("div", { style: { marginBottom: 16, fontSize: 12, color: "#B9B6A6" } },
+      "為了避免把雲端的真實紀錄覆蓋成空白，這裡先不會讓你繼續操作，請重試或重新整理頁面。"),
+    /*#__PURE__*/React.createElement("button", {
+      className: "primary-btn",
+      onClick: () => { setLoaded(false); setLoadAttempt(a => a + 1); }
+    }, "重新讀取")
+  ) : screen.view === "home" ? /*#__PURE__*/React.createElement(EditionPicker, {
     textbooks: TEXTBOOKS,
     progress: progress,
     onOpenEdition: edition => setScreen({
