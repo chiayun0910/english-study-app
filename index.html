@@ -489,8 +489,15 @@ function findWord(unitId, en, progress) {
   const unit = UNITS.find(u => u.id === unitId);
   return unit ? unit.words.find(w => w.en === en) : null;
 }
+// 拼字練習用的自訂虛擬鍵盤（OnScreenKeyboard）只有小寫英文字母、空白、
+// 刪除鍵，完全沒有標點符號、撇號鍵，所以像 "Good job!"、"What's up?"
+// 這種片語型單字，結尾的驚嘆號／問號／撇號是不管怎麼拼都打不出來的，
+// 比對時這些標點符號要整個忽略掉，不然永遠不可能拼對
 function normalizeAnswer(str) {
-  return str.trim().toLowerCase().replace(/\s+/g, " ");
+  // 撇號直接刪掉、不是換成空白，這樣 "what's" 比對時會變成 "whats"
+  // （跟使用者在鍵盤上只能連續打 w-h-a-t-s 打出來的結果一致），
+  // 不會因為撇號的位置被拆成兩個字
+  return str.trim().toLowerCase().replace(/'/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 }
 function escapeRegex(str) {
   return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
