@@ -5665,7 +5665,7 @@ const rootEl = document.getElementById('root');
 
 /* 題庫內容改成從 data/lessons.json 非同步載入，跟程式碼分開放，
    之後只要改那個 JSON 檔就能新增/修改單字內容，不用再動這份程式碼 */
-fetch('data/lessons.json')
+fetch('data/lessons.json', { cache: 'no-store' })
   .then(res => {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     return res.json();
