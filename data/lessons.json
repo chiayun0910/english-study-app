@@ -14,7 +14,7 @@
             {
               "id": "u1-1",
               "title": "Part 1",
-              "zh": "天氣與季節",
+              "zh": "天氣與自然 Weather & Nature",
               "color": "#E8604C",
               "words": [
                 {
@@ -416,7 +416,15 @@
                       "en": "Flying a kite is dangerous when it's windy."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u1-2",
+              "title": "Part 2",
+              "zh": "天氣與自然 Weather & Nature",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "snowy",
                   "pos": "adj.",
@@ -588,15 +596,7 @@
                       "en": "The school's summer camp starts in July."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u1-2",
-              "title": "Part 2",
-              "zh": "感覺與周遭",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "autumn / fall",
                   "pos": "n.",
@@ -768,7 +768,15 @@
                       "en": "The sky suddenly became very dark."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u1-3",
+              "title": "Part 3",
+              "zh": "天氣與自然 Weather & Nature",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "feel / felt",
                   "pos": "v.",
@@ -1116,10 +1124,10 @@
               ]
             },
             {
-              "id": "u1-3",
-              "title": "Part 3",
-              "zh": "危險與解決",
-              "color": "#4CAF7D",
+              "id": "u1-4",
+              "title": "Part 4",
+              "zh": "天氣與自然 Weather & Nature",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "afraid",
@@ -1465,7 +1473,15 @@
                       "en": "These endangered animals are facing the danger of disappearing."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u1-5",
+              "title": "Part 5",
+              "zh": "天氣與自然 Weather & Nature",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "fix",
                   "pos": "v.",
@@ -1639,15 +1655,7 @@
                       "en": "How far you can see depends on the weather."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u1-4",
-              "title": "Part 4",
-              "zh": "自然與保護",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "fisherman",
                   "pos": "n.",
@@ -1819,7 +1827,15 @@
                       "en": "This song made many listeners cry."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u1-6",
+              "title": "Part 6",
+              "zh": "天氣與自然 Weather & Nature",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "live",
                   "pos": "v.",
@@ -2177,7 +2193,7 @@
             {
               "id": "u2-1",
               "title": "Part 1",
-              "zh": "身體部位",
+              "zh": "身體與健康 Body & Health",
               "color": "#E8604C",
               "words": [
                 {
@@ -2578,7 +2594,15 @@
                       "en": "The child's knees were covered in mud from kneeling on the ground."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u2-2",
+              "title": "Part 2",
+              "zh": "身體與健康 Body & Health",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "leg",
                   "pos": "n.",
@@ -2749,15 +2773,7 @@
                       "en": "This pelican's neck can stretch very long."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u2-2",
-              "title": "Part 2",
-              "zh": "生病與看醫生",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "catch / caught a cold",
                   "pos": "phr.",
@@ -2986,7 +3002,15 @@
                       "en": "If a sore throat lasts for several days, you should see a doctor."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u2-3",
+              "title": "Part 3",
+              "zh": "身體與健康 Body & Health",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "sick",
                   "pos": "adj.",
@@ -3395,10 +3419,10 @@
               ]
             },
             {
-              "id": "u2-3",
-              "title": "Part 3",
-              "zh": "溝通與說明",
-              "color": "#4CAF7D",
+              "id": "u2-4",
+              "title": "Part 4",
+              "zh": "身體與健康 Body & Health",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "speak / spoke",
@@ -3800,7 +3824,15 @@
                       "en": "This movie is seen as one of the best films this year."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u2-5",
+              "title": "Part 5",
+              "zh": "身體與健康 Body & Health",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "as for",
                   "pos": "phr.",
@@ -4029,15 +4061,7 @@
                       "en": "Staying happy is also important for your health."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u2-4",
-              "title": "Part 4",
-              "zh": "生活與其他",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "ice cream",
                   "pos": "n.",
@@ -4209,7 +4233,15 @@
                       "en": "This coat shrank after it was washed."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u2-6",
+              "title": "Part 6",
+              "zh": "身體與健康 Body & Health",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "healthy",
                   "pos": "adj.",
@@ -4624,7 +4656,7 @@
             {
               "id": "u3-1",
               "title": "Part 1",
-              "zh": "動物與地圖",
+              "zh": "動物與生活 Animals & Daily Life",
               "color": "#E8604C",
               "words": [
                 {
@@ -5026,7 +5058,15 @@
                       "en": "This cow is much bigger than the other cows."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u3-2",
+              "title": "Part 2",
+              "zh": "動物與生活 Animals & Daily Life",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "map",
                   "pos": "n.",
@@ -5199,15 +5239,7 @@
                       "en": "The middle part of this book is the most interesting."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u3-2",
-              "title": "Part 2",
-              "zh": "森林與物品",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "quarter",
                   "pos": "n.",
@@ -5435,7 +5467,15 @@
                       "en": "Our car passed a beautiful forest."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u3-3",
+              "title": "Part 3",
+              "zh": "動物與生活 Animals & Daily Life",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "forest",
                   "pos": "n.",
@@ -5779,15 +5819,7 @@
                       "en": "This news quickly reached the whole world."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u3-3",
-              "title": "Part 3",
-              "zh": "動作與方向",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "rock",
                   "pos": "n./v.",
@@ -5846,7 +5878,15 @@
                       "en": "They climbed up the path covered with rocks."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u3-4",
+              "title": "Part 4",
+              "zh": "動物與生活 Animals & Daily Life",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "fly / flew",
                   "pos": "v.",
@@ -6193,7 +6233,15 @@
                       "en": "Good job! You did better on this test than last time."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u3-5",
+              "title": "Part 5",
+              "zh": "動物與生活 Animals & Daily Life",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "be proud of",
                   "pos": "phr.",
@@ -6366,15 +6414,7 @@
                       "en": "After some argument, they finally reached an agreement."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u3-4",
-              "title": "Part 4",
-              "zh": "情緒與時間",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "top",
                   "pos": "n./adj.",
@@ -6549,7 +6589,15 @@
                       "en": "We finally finished this long trip."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u3-6",
+              "title": "Part 6",
+              "zh": "動物與生活 Animals & Daily Life",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "anything",
                   "pos": "pron.",
@@ -6904,7 +6952,7 @@
             {
               "id": "u4-1",
               "title": "Part 1",
-              "zh": "職業",
+              "zh": "職業與才藝 Jobs & Talents",
               "color": "#E8604C",
               "words": [
                 {
@@ -7305,7 +7353,15 @@
                       "en": "He has been a factory worker for ten years."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u4-2",
+              "title": "Part 2",
+              "zh": "職業與才藝 Jobs & Talents",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "actor",
                   "pos": "n.",
@@ -7476,15 +7532,7 @@
                       "en": "A reporter asked the principal about the new rule."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u4-2",
-              "title": "Part 2",
-              "zh": "才藝與媒體",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "singer",
                   "pos": "n.",
@@ -7712,7 +7760,15 @@
                       "en": "This song sounds especially nice played on the guitar."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u4-3",
+              "title": "Part 3",
+              "zh": "職業與才藝 Jobs & Talents",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "drum",
                   "pos": "n.",
@@ -8058,10 +8114,10 @@
               ]
             },
             {
-              "id": "u4-3",
-              "title": "Part 3",
-              "zh": "夢想與情緒",
-              "color": "#4CAF7D",
+              "id": "u4-4",
+              "title": "Part 4",
+              "zh": "職業與才藝 Jobs & Talents",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "gift",
@@ -8407,7 +8463,15 @@
                       "en": "He left without saying goodbye."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u4-5",
+              "title": "Part 5",
+              "zh": "職業與才藝 Jobs & Talents",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "dream",
                   "pos": "n./v.",
@@ -8638,15 +8702,7 @@
                       "en": "The two dogs fought in the park."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u4-4",
-              "title": "Part 4",
-              "zh": "人際與日常片語",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "one another",
                   "pos": "pron.",
@@ -8761,7 +8817,15 @@
                       "en": "He donated money to that orphanage."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u4-6",
+              "title": "Part 6",
+              "zh": "職業與才藝 Jobs & Talents",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "famous",
                   "pos": "adj.",
@@ -9122,7 +9186,7 @@
             {
               "id": "u5-1",
               "title": "Part 1",
-              "zh": "地點與商店",
+              "zh": "地點與消費 Places & Shopping",
               "color": "#E8604C",
               "words": [
                 {
@@ -9523,7 +9587,15 @@
                       "en": "That bridge was closed for repairs because it was too old."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u5-2",
+              "title": "Part 2",
+              "zh": "地點與消費 Places & Shopping",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "hotel",
                   "pos": "n.",
@@ -9751,15 +9823,7 @@
                       "en": "This small bookstore sells all kinds of interesting magazines."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u5-2",
-              "title": "Part 2",
-              "zh": "旅遊與計畫",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "post office",
                   "pos": "n.",
@@ -9930,7 +9994,15 @@
                       "en": "We made a lot of new friends during the trip."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u5-3",
+              "title": "Part 3",
+              "zh": "地點與消費 Places & Shopping",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "during",
                   "pos": "prep.",
@@ -10338,10 +10410,10 @@
               ]
             },
             {
-              "id": "u5-3",
-              "title": "Part 3",
-              "zh": "數量與時間",
-              "color": "#4CAF7D",
+              "id": "u5-4",
+              "title": "Part 4",
+              "zh": "地點與消費 Places & Shopping",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "thousand",
@@ -10746,7 +10818,15 @@
                       "en": "Building this temple cost many years and a lot of money."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u5-5",
+              "title": "Part 5",
+              "zh": "地點與消費 Places & Shopping",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "fan",
                   "pos": "n.",
@@ -10918,15 +10998,7 @@
                       "en": "She bargained with the vendor."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u5-4",
-              "title": "Part 4",
-              "zh": "市集與交易",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "quick",
                   "pos": "adj.",
@@ -11154,7 +11226,15 @@
                       "en": "There are several boats rowing on the lake."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u5-6",
+              "title": "Part 6",
+              "zh": "地點與消費 Places & Shopping",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "sell / sold",
                   "pos": "v.",
@@ -11510,7 +11590,7 @@
             {
               "id": "u6-1",
               "title": "Part 1",
-              "zh": "交通工具與方向①",
+              "zh": "交通與問路 Transportation & Directions",
               "color": "#E8604C",
               "words": [
                 {
@@ -11854,7 +11934,15 @@
                       "en": "Taking a taxi to that department store is convenient."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u6-2",
+              "title": "Part 2",
+              "zh": "交通與問路 Transportation & Directions",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "ship",
                   "pos": "n.",
@@ -12028,15 +12116,7 @@
                       "en": "This restaurant's windows face west, so you can see the sunset."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u6-2",
-              "title": "Part 2",
-              "zh": "方向與問路",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "south",
                   "pos": "n./adj./adv.",
@@ -12211,7 +12291,15 @@
                       "en": "He drove until late last night before coming home."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u6-3",
+              "title": "Part 3",
+              "zh": "交通與問路 Transportation & Directions",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "ride / rode",
                   "pos": "v./n.",
@@ -12560,10 +12648,10 @@
               ]
             },
             {
-              "id": "u6-3",
-              "title": "Part 3",
-              "zh": "位置與規定",
-              "color": "#4CAF7D",
+              "id": "u6-4",
+              "title": "Part 4",
+              "zh": "交通與問路 Transportation & Directions",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "straight",
@@ -12909,7 +12997,15 @@
                       "en": "That key is broken, so it can't open the door."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u6-5",
+              "title": "Part 5",
+              "zh": "交通與問路 Transportation & Directions",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "shake / shook hands",
                   "pos": "phr.",
@@ -13081,15 +13177,7 @@
                       "en": "These pants have especially deep pockets."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "u6-4",
-              "title": "Part 4",
-              "zh": "人物與生活",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "monster",
                   "pos": "n.",
@@ -13260,7 +13348,15 @@
                       "en": "There is a convenience store nearby, which is really convenient."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "u6-6",
+              "title": "Part 6",
+              "zh": "交通與問路 Transportation & Directions",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "mistake",
                   "pos": "n.",
@@ -28077,7 +28173,7 @@
             {
               "id": "kj-b1-u1-1",
               "title": "Part 1",
-              "zh": "家庭成員",
+              "zh": "家人與校園生活",
               "color": "#E8604C",
               "words": [
                 {
@@ -28478,7 +28574,15 @@
                       "en": "Their son runs very fast."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u1-2",
+              "title": "Part 2",
+              "zh": "家人與校園生活",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "daughter",
                   "pos": "n.",
@@ -28650,15 +28754,7 @@
                       "en": "This child made a new friend at school yesterday."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u1-2",
-              "title": "Part 2",
-              "zh": "校園人物",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "young",
                   "pos": "adj.",
@@ -28830,7 +28926,15 @@
                       "en": "She drew a handsome prince."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u1-3",
+              "title": "Part 3",
+              "zh": "家人與校園生活",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "our",
                   "pos": "det.",
@@ -29176,10 +29280,10 @@
               ]
             },
             {
-              "id": "kj-b1-u1-3",
-              "title": "Part 3",
-              "zh": "初次見面",
-              "color": "#4CAF7D",
+              "id": "kj-b1-u1-4",
+              "title": "Part 4",
+              "zh": "家人與校園生活",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "again",
@@ -29522,7 +29626,15 @@
                       "en": "Although the teacher is strict, everyone respects him."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u1-5",
+              "title": "Part 5",
+              "zh": "家人與校園生活",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "junior high school",
                   "pos": "n.",
@@ -29693,15 +29805,7 @@
                       "en": "The farmer donates some of his harvest to the school every year."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u1-4",
-              "title": "Part 4",
-              "zh": "職業與外表",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "cook",
                   "pos": "n./v.",
@@ -29874,7 +29978,15 @@
                       "en": "This is the most beautiful beach I have ever seen."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u1-6",
+              "title": "Part 6",
+              "zh": "家人與校園生活",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "woman",
                   "pos": "n.",
@@ -30230,7 +30342,7 @@
             {
               "id": "kj-b1-u2-1",
               "title": "Part 1",
-              "zh": "動物園動物",
+              "zh": "動物園裡的動物",
               "color": "#E8604C",
               "words": [
                 {
@@ -30633,7 +30745,15 @@
                       "en": "He set a trap to catch the mouse."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u2-2",
+              "title": "Part 2",
+              "zh": "動物園裡的動物",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "bear",
                   "pos": "n.",
@@ -30806,15 +30926,7 @@
                       "en": "This shop sells Chinese snacks."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u2-2",
-              "title": "Part 2",
-              "zh": "十二生肖動物",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "animal",
                   "pos": "n.",
@@ -31043,7 +31155,15 @@
                       "en": "The ox is resting under the tree."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u2-3",
+              "title": "Part 3",
+              "zh": "動物園裡的動物",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "rabbit",
                   "pos": "n.",
@@ -31328,15 +31448,7 @@
                       "en": "He feeds the goat every morning."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u2-3",
-              "title": "Part 3",
-              "zh": "動物特性",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "rooster",
                   "pos": "n.",
@@ -31393,7 +31505,15 @@
                       "en": "That rooster looks very impressive."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u2-4",
+              "title": "Part 4",
+              "zh": "動物園裡的動物",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "smart",
                   "pos": "adj.",
@@ -31736,7 +31856,15 @@
                       "en": "What about doing homework before going out?"
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u2-5",
+              "title": "Part 5",
+              "zh": "動物園裡的動物",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "people person",
                   "pos": "n.",
@@ -31907,15 +32035,7 @@
                       "en": "This elephant has a very good memory."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u2-4",
-              "title": "Part 4",
-              "zh": "比較與描述",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "or",
                   "pos": "conj.",
@@ -32086,7 +32206,15 @@
                       "en": "Their personalities are very different."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u2-6",
+              "title": "Part 6",
+              "zh": "動物園裡的動物",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "very",
                   "pos": "adv.",
@@ -32441,7 +32569,7 @@
             {
               "id": "kj-b1-u3-1",
               "title": "Part 1",
-              "zh": "居家空間與方位",
+              "zh": "居家空間與生活用語",
               "color": "#E8604C",
               "words": [
                 {
@@ -32842,7 +32970,15 @@
                       "en": "He stood between me and my brother."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u3-2",
+              "title": "Part 2",
+              "zh": "居家空間與生活用語",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "next to",
                   "pos": "prep.",
@@ -33013,15 +33149,7 @@
                       "en": "Please tell me what time it is."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u3-2",
-              "title": "Part 2",
-              "zh": "居家與科技",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "house",
                   "pos": "n.",
@@ -33249,7 +33377,15 @@
                       "en": "He shared his idea about this plan."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u3-3",
+              "title": "Part 3",
+              "zh": "居家空間與生活用語",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "let's...",
                   "pos": "phr.",
@@ -33592,15 +33728,7 @@
                       "en": "I see. Then this problem is solved."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u3-3",
-              "title": "Part 3",
-              "zh": "步驟與選擇",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "step",
                   "pos": "n.",
@@ -33657,7 +33785,15 @@
                       "en": "He practiced writing by following the teacher's steps."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u3-4",
+              "title": "Part 4",
+              "zh": "居家空間與生活用語",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "upload",
                   "pos": "v.",
@@ -34056,7 +34192,15 @@
                       "en": "This painting is expensive because it is famous."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u3-5",
+              "title": "Part 5",
+              "zh": "居家空間與生活用語",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "with",
                   "pos": "prep.",
@@ -34170,15 +34314,7 @@
                       "en": "He is very interested in this question."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u3-4",
-              "title": "Part 4",
-              "zh": "居家感官描述",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "soft",
                   "pos": "adj.",
@@ -34407,7 +34543,15 @@
                       "en": "We walked around the lake."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u3-6",
+              "title": "Part 6",
+              "zh": "居家空間與生活用語",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "world",
                   "pos": "n.",
@@ -34763,7 +34907,7 @@
             {
               "id": "kj-b1-u4-1",
               "title": "Part 1",
-              "zh": "課堂常用語",
+              "zh": "交通安全與3C生活",
               "color": "#E8604C",
               "words": [
                 {
@@ -35109,7 +35253,15 @@
                       "en": "The boss makes us write a report every day."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u4-2",
+              "title": "Part 2",
+              "zh": "交通安全與3C生活",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "any",
                   "pos": "adj./pron.",
@@ -35281,15 +35433,7 @@
                       "en": "She can't believe the news."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u4-2",
-              "title": "Part 2",
-              "zh": "作息與過馬路",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "talk",
                   "pos": "v.",
@@ -35460,7 +35604,15 @@
                       "en": "Our train was late."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u4-3",
+              "title": "Part 3",
+              "zh": "交通安全與3C生活",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "early",
                   "pos": "adj.",
@@ -35806,10 +35958,10 @@
               ]
             },
             {
-              "id": "kj-b1-u4-3",
-              "title": "Part 3",
-              "zh": "交通安全提醒",
-              "color": "#4CAF7D",
+              "id": "kj-b1-u4-4",
+              "title": "Part 4",
+              "zh": "交通安全與3C生活",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "watch out",
@@ -36152,7 +36304,15 @@
                       "en": "He put his backpack on the ground."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u4-5",
+              "title": "Part 5",
+              "zh": "交通安全與3C生活",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "design",
                   "pos": "n./v.",
@@ -36267,15 +36427,7 @@
                       "en": "Users should protect their own passwords."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u4-4",
-              "title": "Part 4",
-              "zh": "路上與美國",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "download",
                   "pos": "v.",
@@ -36503,7 +36655,15 @@
                       "en": "Please wait at the crosswalk; don't cross carelessly."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u4-6",
+              "title": "Part 6",
+              "zh": "交通安全與3C生活",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "also",
                   "pos": "adv.",
@@ -36858,7 +37018,7 @@
             {
               "id": "kj-b1-u5-1",
               "title": "Part 1",
-              "zh": "星期幾",
+              "zh": "星期、時間與社團活動",
               "color": "#E8604C",
               "words": [
                 {
@@ -37202,7 +37362,15 @@
                       "en": "We are going hiking this Thursday."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u5-2",
+              "title": "Part 2",
+              "zh": "星期、時間與社團活動",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "Friday",
                   "pos": "n.",
@@ -37373,15 +37541,7 @@
                       "en": "This is my fifteenth birthday."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u5-2",
-              "title": "Part 2",
-              "zh": "週末與日常",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "party",
                   "pos": "n.",
@@ -37552,7 +37712,15 @@
                       "en": "This is the busiest day at school."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u5-3",
+              "title": "Part 3",
+              "zh": "星期、時間與社團活動",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "weekend",
                   "pos": "n.",
@@ -37899,10 +38067,10 @@
               ]
             },
             {
-              "id": "kj-b1-u5-3",
-              "title": "Part 3",
-              "zh": "社團與會議",
-              "color": "#4CAF7D",
+              "id": "kj-b1-u5-4",
+              "title": "Part 4",
+              "zh": "星期、時間與社團活動",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "join",
@@ -38246,7 +38414,15 @@
                       "en": "We're meeting at 2:00 p.m."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u5-5",
+              "title": "Part 5",
+              "zh": "星期、時間與社團活動",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "life",
                   "pos": "n.",
@@ -38417,15 +38593,7 @@
                       "en": "It's already four o'clock."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u5-4",
-              "title": "Part 4",
-              "zh": "時間與天象",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "everyone (everybody)",
                   "pos": "pron.",
@@ -38596,7 +38764,15 @@
                       "en": "This city holds a music festival every year."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u5-6",
+              "title": "Part 6",
+              "zh": "星期、時間與社團活動",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "say / said",
                   "pos": "v.",
@@ -38897,7 +39073,7 @@
             {
               "id": "kj-b1-u6-1",
               "title": "Part 1",
-              "zh": "校園設施",
+              "zh": "校園設施與生活感受",
               "color": "#E8604C",
               "words": [
                 {
@@ -39241,7 +39417,15 @@
                       "en": "This playground closes at night."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u6-2",
+              "title": "Part 2",
+              "zh": "校園設施與生活感受",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "swing",
                   "pos": "n.",
@@ -39412,15 +39596,7 @@
                       "en": "This garden has a bench to sit on."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u6-2",
-              "title": "Part 2",
-              "zh": "遊樂設施與建築",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "seesaw",
                   "pos": "n.",
@@ -39592,7 +39768,15 @@
                       "en": "The body needs rest after a long workout."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u6-3",
+              "title": "Part 3",
+              "zh": "校園設施與生活感受",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "show ... around",
                   "pos": "phr.",
@@ -39938,10 +40122,10 @@
               ]
             },
             {
-              "id": "kj-b1-u6-3",
-              "title": "Part 3",
-              "zh": "同學與物品",
-              "color": "#4CAF7D",
+              "id": "kj-b1-u6-4",
+              "title": "Part 4",
+              "zh": "校園設施與生活感受",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "classmate",
@@ -40287,7 +40471,15 @@
                       "en": "I don't know what to wear tomorrow."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u6-5",
+              "title": "Part 5",
+              "zh": "校園設施與生活感受",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "still",
                   "pos": "adv.",
@@ -40460,15 +40652,7 @@
                       "en": "Her feet were tired after the dance class."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b1-u6-4",
-              "title": "Part 4",
-              "zh": "感受與想法",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "find one's feet",
                   "pos": "phr.",
@@ -40639,7 +40823,15 @@
                       "en": "He made sandwiches for the whole family."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b1-u6-6",
+              "title": "Part 6",
+              "zh": "校園設施與生活感受",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "meaning",
                   "pos": "n.",
@@ -41004,7 +41196,7 @@
             {
               "id": "kj-b2-u1-1",
               "title": "Part 1",
-              "zh": "早晨作息",
+              "zh": "作息、運動與校園生活",
               "color": "#E8604C",
               "words": [
                 {
@@ -41409,7 +41601,15 @@
                       "en": "His dog chewed up his homework."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u1-2",
+              "title": "Part 2",
+              "zh": "作息、運動與校園生活",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "baseball",
                   "pos": "n.",
@@ -41523,15 +41723,7 @@
                       "en": "The soccer match was canceled because of heavy rain."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u1-2",
-              "title": "Part 2",
-              "zh": "運動與成績",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "video game",
                   "pos": "n.",
@@ -41818,7 +42010,15 @@
                       "en": "We knew it was going to rain."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u1-3",
+              "title": "Part 3",
+              "zh": "作息、運動與校園生活",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "player",
                   "pos": "n.",
@@ -41989,15 +42189,7 @@
                       "en": "Our English test was canceled."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u1-3",
-              "title": "Part 3",
-              "zh": "頻率與邀約",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "study",
                   "pos": "n./v.",
@@ -42226,7 +42418,15 @@
                       "en": "We all enjoyed the basketball game."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u1-4",
+              "title": "Part 4",
+              "zh": "作息、運動與校園生活",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "then",
                   "pos": "adv.",
@@ -42454,15 +42654,7 @@
                       "en": "Can you tell me how much this ticket is?"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u1-4",
-              "title": "Part 4",
-              "zh": "球類運動與金額",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "hundred",
                   "pos": "n.",
@@ -42633,7 +42825,15 @@
                       "en": "We play badminton at home on rainy days."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u1-5",
+              "title": "Part 5",
+              "zh": "作息、運動與校園生活",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "tennis",
                   "pos": "n.",
@@ -42918,15 +43118,7 @@
                       "en": "She made many new friends after she moved to the new house."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u1-5",
-              "title": "Part 5",
-              "zh": "輸贏與比賽",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "hit",
                   "pos": "v./n.",
@@ -43043,7 +43235,15 @@
                       "en": "She thinks drawing is a lot of fun."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u1-6",
+              "title": "Part 6",
+              "zh": "作息、運動與校園生活",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "win / won",
                   "pos": "v.",
@@ -43401,7 +43601,7 @@
             {
               "id": "kj-b2-u2-1",
               "title": "Part 1",
-              "zh": "打掃與地點",
+              "zh": "家事、頻率與生活雜項",
               "color": "#E8604C",
               "words": [
                 {
@@ -43806,7 +44006,15 @@
                       "en": "Please set all the chairs before we start."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u2-2",
+              "title": "Part 2",
+              "zh": "家事、頻率與生活雜項",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "street",
                   "pos": "n.",
@@ -43920,15 +44128,7 @@
                       "en": "They plan to open a new shop near the market."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u2-2",
-              "title": "Part 2",
-              "zh": "頻率副詞一",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "town",
                   "pos": "n.",
@@ -44213,7 +44413,15 @@
                       "en": "Saving money is a great habit."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u2-3",
+              "title": "Part 3",
+              "zh": "家事、頻率與生活雜項",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "never",
                   "pos": "adv.",
@@ -44385,15 +44593,7 @@
                       "en": "We often chat until late."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u2-3",
-              "title": "Part 3",
-              "zh": "頻率副詞二",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "sometimes",
                   "pos": "adv.",
@@ -44622,7 +44822,15 @@
                       "en": "This shop is usually closed on Mondays."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u2-4",
+              "title": "Part 4",
+              "zh": "家事、頻率與生活雜項",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "dirty",
                   "pos": "adj.",
@@ -44907,15 +45115,7 @@
                       "en": "We practice badminton twice a week."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u2-4",
-              "title": "Part 4",
-              "zh": "科技與可能性",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "terrible",
                   "pos": "adj.",
@@ -45029,7 +45229,15 @@
                       "en": "How often do you exercise?"
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u2-5",
+              "title": "Part 5",
+              "zh": "家事、頻率與生活雜項",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "cellphone",
                   "pos": "n.",
@@ -45373,15 +45581,7 @@
                       "en": "The teacher taught us how to avoid spreading germs."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u2-5",
-              "title": "Part 5",
-              "zh": "生活雜項",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "toilet seat",
                   "pos": "n.",
@@ -45438,7 +45638,15 @@
                       "en": "She reminded her brother to put the toilet seat down."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u2-6",
+              "title": "Part 6",
+              "zh": "家事、頻率與生活雜項",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "answer",
                   "pos": "n./v.",
@@ -45852,7 +46060,7 @@
             {
               "id": "kj-b2-u3-1",
               "title": "Part 1",
-              "zh": "月份一",
+              "zh": "月份、節日與序數",
               "color": "#E8604C",
               "words": [
                 {
@@ -46196,7 +46404,15 @@
                       "en": "This store opened in June."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u3-2",
+              "title": "Part 2",
+              "zh": "月份、節日與序數",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "July",
                   "pos": "n.",
@@ -46367,15 +46583,7 @@
                       "en": "This shop started business in September."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u3-2",
-              "title": "Part 2",
-              "zh": "月份與節日",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "October",
                   "pos": "n.",
@@ -46546,7 +46754,15 @@
                       "en": "We went shopping for New Year's gifts together in December."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u3-3",
+              "title": "Part 3",
+              "zh": "月份、節日與序數",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "Easter",
                   "pos": "n.",
@@ -46893,10 +47109,10 @@
               ]
             },
             {
-              "id": "kj-b2-u3-3",
-              "title": "Part 3",
-              "zh": "序數與疑問詞",
-              "color": "#4CAF7D",
+              "id": "kj-b2-u3-4",
+              "title": "Part 4",
+              "zh": "月份、節日與序數",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "whose",
@@ -47243,7 +47459,15 @@
                       "en": "She put the old toys away in a box."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u3-5",
+              "title": "Part 5",
+              "zh": "月份、節日與序數",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "first",
                   "pos": "adj./n./adv.",
@@ -47415,15 +47639,7 @@
                       "en": "The view over there is really beautiful."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u3-4",
-              "title": "Part 4",
-              "zh": "情感與人際",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "take care of",
                   "pos": "phr.",
@@ -47594,7 +47810,15 @@
                       "en": "She circled the misspelled letter with a red pen."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u3-6",
+              "title": "Part 6",
+              "zh": "月份、節日與序數",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "dear",
                   "pos": "adj.",
@@ -47893,7 +48117,7 @@
             {
               "id": "kj-b2-u4-1",
               "title": "Part 1",
-              "zh": "餐具與食物",
+              "zh": "食物與烹飪",
               "color": "#E8604C",
               "words": [
                 {
@@ -48352,7 +48576,15 @@
                       "en": "We had pie for dessert after dinner."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u4-2",
+              "title": "Part 2",
+              "zh": "食物與烹飪",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "piece",
                   "pos": "n.",
@@ -48409,15 +48641,7 @@
                       "en": "Could you give me another piece of cookie?"
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u4-2",
-              "title": "Part 2",
-              "zh": "調味料與量詞",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "glass",
                   "pos": "n.",
@@ -48759,7 +48983,15 @@
                       "en": "She still needs a few hours to get home."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u4-3",
+              "title": "Part 3",
+              "zh": "食物與烹飪",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "a little",
                   "pos": "phr.",
@@ -48930,15 +49162,7 @@
                       "en": "He ate three pancakes before he was full."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u4-3",
-              "title": "Part 3",
-              "zh": "需求與詢問",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "help",
                   "pos": "v./n.",
@@ -49168,7 +49392,15 @@
                       "en": "We all need a break."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u4-4",
+              "title": "Part 4",
+              "zh": "食物與烹飪",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "flour",
                   "pos": "n.",
@@ -49397,15 +49629,7 @@
                       "en": "These ingredients are enough to make ten cakes."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u4-4",
-              "title": "Part 4",
-              "zh": "口味與難度",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "yummy",
                   "pos": "adj.",
@@ -49577,7 +49801,15 @@
                       "en": "He thinks the English test is easy."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u4-5",
+              "title": "Part 5",
+              "zh": "食物與烹飪",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "how much",
                   "pos": "phr.",
@@ -49920,15 +50152,7 @@
                       "en": "Mom heated up the dinner a little."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u4-5",
-              "title": "Part 5",
-              "zh": "烘焙用語",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "pan",
                   "pos": "n.",
@@ -49985,7 +50209,15 @@
                       "en": "She made pancakes with that pan."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u4-6",
+              "title": "Part 6",
+              "zh": "食物與烹飪",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "butter",
                   "pos": "n.",
@@ -50400,7 +50632,7 @@
             {
               "id": "kj-b2-u5-1",
               "title": "Part 1",
-              "zh": "過去的活動",
+              "zh": "過去經驗與生活片語",
               "color": "#E8604C",
               "words": [
                 {
@@ -50746,7 +50978,15 @@
                       "en": "This tradition started a long time ago."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u5-2",
+              "title": "Part 2",
+              "zh": "過去經驗與生活片語",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "computer",
                   "pos": "n.",
@@ -50862,15 +51102,7 @@
                       "en": "She packed her bags before leaving."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u5-2",
-              "title": "Part 2",
-              "zh": "時間與感受",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "yesterday",
                   "pos": "adv.",
@@ -51099,7 +51331,15 @@
                       "en": "The meeting will last two hours."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u5-3",
+              "title": "Part 3",
+              "zh": "過去經驗與生活片語",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "story",
                   "pos": "n.",
@@ -51327,15 +51567,7 @@
                       "en": "You should apologize to him."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u5-3",
-              "title": "Part 3",
-              "zh": "程度與時間副詞",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "wrong",
                   "pos": "adj.",
@@ -51392,7 +51624,15 @@
                       "en": "He got the wrong answer for this math problem."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u5-4",
+              "title": "Part 4",
+              "zh": "過去經驗與生活片語",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "so",
                   "pos": "adv.",
@@ -51677,7 +51917,15 @@
                       "en": "He always shares his toys with his brother."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u5-5",
+              "title": "Part 5",
+              "zh": "過去經驗與生活片語",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "snack",
                   "pos": "n.",
@@ -51791,15 +52039,7 @@
                       "en": "She tried to climb the rock wall for the first time."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u5-4",
-              "title": "Part 4",
-              "zh": "遊戲與智慧",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "kid",
                   "pos": "v./n.",
@@ -51971,7 +52211,15 @@
                       "en": "He threw away the leftovers."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u5-6",
+              "title": "Part 6",
+              "zh": "過去經驗與生活片語",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "hide-and-seek",
                   "pos": "n.",
@@ -52269,7 +52517,7 @@
             {
               "id": "kj-b2-u6-1",
               "title": "Part 1",
-              "zh": "地形景觀",
+              "zh": "地形、不規則動詞與環保",
               "color": "#E8604C",
               "words": [
                 {
@@ -52670,7 +52918,15 @@
                       "en": "We sat by the pond for the whole afternoon."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u6-2",
+              "title": "Part 2",
+              "zh": "地形、不規則動詞與環保",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "hike",
                   "pos": "v.",
@@ -52785,15 +53041,7 @@
                       "en": "We swam in the pool all afternoon."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u6-2",
-              "title": "Part 2",
-              "zh": "旅行與物品",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "airport",
                   "pos": "n.",
@@ -53021,7 +53269,15 @@
                       "en": "I need to buy a new suitcase."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u6-3",
+              "title": "Part 3",
+              "zh": "地形、不規則動詞與環保",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "through",
                   "pos": "prep.",
@@ -53372,10 +53628,10 @@
               ]
             },
             {
-              "id": "kj-b2-u6-3",
-              "title": "Part 3",
-              "zh": "學校與規範",
-              "color": "#4CAF7D",
+              "id": "kj-b2-u6-4",
+              "title": "Part 4",
+              "zh": "地形、不規則動詞與環保",
+              "color": "#B07CC6",
               "words": [
                 {
                   "en": "begin / began",
@@ -53719,7 +53975,15 @@
                       "en": "This bread is dairy-free."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u6-5",
+              "title": "Part 5",
+              "zh": "地形、不規則動詞與環保",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "kind",
                   "pos": "n./adj.",
@@ -53892,15 +54156,7 @@
                       "en": "We bought some fresh fruit at the market."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b2-u6-4",
-              "title": "Part 4",
-              "zh": "數量與統計",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "hospital",
                   "pos": "n.",
@@ -54071,7 +54327,15 @@
                       "en": "He donates money to poor children in the area."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b2-u6-6",
+              "title": "Part 6",
+              "zh": "地形、不規則動詞與環保",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "stop",
                   "pos": "v./n.",
@@ -54437,7 +54701,7 @@
             {
               "id": "kj-b4-u1-1",
               "title": "Part 1",
-              "zh": "衣物配件一",
+              "zh": "衣物、購物與流行",
               "color": "#E8604C",
               "words": [
                 {
@@ -54838,7 +55102,15 @@
                       "en": "He walked into the classroom wearing a heavy jacket."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u1-2",
+              "title": "Part 2",
+              "zh": "衣物、購物與流行",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "skirt",
                   "pos": "n.",
@@ -54952,15 +55224,7 @@
                       "en": "This ring means a lot to her."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u1-2",
-              "title": "Part 2",
-              "zh": "衣物配件二",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "sock",
                   "pos": "n.",
@@ -55245,7 +55509,15 @@
                       "en": "She bought a pair of black pants to match her white shirt."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u1-3",
+              "title": "Part 3",
+              "zh": "衣物、購物與流行",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "wallet",
                   "pos": "n.",
@@ -55416,15 +55688,7 @@
                       "en": "He gave his girlfriend a pair of pink gloves."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u1-3",
-              "title": "Part 3",
-              "zh": "試穿與比較",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "try on",
                   "pos": "phr.",
@@ -55653,7 +55917,15 @@
                       "en": "The design of these shoes looks very fashionable."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u1-4",
+              "title": "Part 4",
+              "zh": "衣物、購物與流行",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "as... as...",
                   "pos": "phr.",
@@ -55881,15 +56153,7 @@
                       "en": "He doesn't care about fashion at all."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u1-4",
-              "title": "Part 4",
-              "zh": "購物與環保",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "medium",
                   "pos": "n./adj.",
@@ -56061,7 +56325,15 @@
                       "en": "He doesn't agree to the terms of this deal."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u1-5",
+              "title": "Part 5",
+              "zh": "衣物、購物與流行",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "comfortable",
                   "pos": "adj.",
@@ -56346,15 +56618,7 @@
                       "en": "He spent ten years building his own business."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u1-5",
-              "title": "Part 5",
-              "zh": "商店與地球",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "customer",
                   "pos": "n.",
@@ -56468,7 +56732,15 @@
                       "en": "This movie was actually better than I expected."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u1-6",
+              "title": "Part 6",
+              "zh": "衣物、購物與流行",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "owner",
                   "pos": "n.",
@@ -56824,7 +57096,7 @@
             {
               "id": "kj-b4-u2-1",
               "title": "Part 1",
-              "zh": "居家電器",
+              "zh": "家電、科技與詐騙防範",
               "color": "#E8604C",
               "words": [
                 {
@@ -57225,7 +57497,15 @@
                       "en": "This old violin needs new strings."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u2-2",
+              "title": "Part 2",
+              "zh": "家電、科技與詐騙防範",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "bow",
                   "pos": "n.",
@@ -57282,15 +57562,7 @@
                       "en": "This bow was the one she used the first time she played the violin."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u2-2",
-              "title": "Part 2",
-              "zh": "電器故障",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "tape",
                   "pos": "n.",
@@ -57632,7 +57904,15 @@
                       "en": "This power bank has a large capacity."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u2-3",
+              "title": "Part 3",
+              "zh": "家電、科技與詐騙防範",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "out of order",
                   "pos": "phr.",
@@ -57746,15 +58026,7 @@
                       "en": "The lyrics of this song are sweet and romantic."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u2-3",
-              "title": "Part 3",
-              "zh": "詐騙警覺",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "most",
                   "pos": "adv./adj.",
@@ -58040,7 +58312,15 @@
                       "en": "He left comments online using a fake account."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u2-4",
+              "title": "Part 4",
+              "zh": "家電、科技與詐騙防範",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "deal",
                   "pos": "n./v.",
@@ -58212,15 +58492,7 @@
                       "en": "He looked at me with a strange expression."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u2-4",
-              "title": "Part 4",
-              "zh": "買賣與拜訪",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "joke",
                   "pos": "n.",
@@ -58448,7 +58720,15 @@
                       "en": "You are welcome to stop by and visit our shop anytime."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u2-5",
+              "title": "Part 5",
+              "zh": "家電、科技與詐騙防範",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "pick up",
                   "pos": "phr.",
@@ -58677,15 +58957,7 @@
                       "en": "The last part of this song is especially moving."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u2-5",
-              "title": "Part 5",
-              "zh": "資訊與語言",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "tip",
                   "pos": "n.",
@@ -58799,7 +59071,15 @@
                       "en": "This information is very helpful for my research."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u2-6",
+              "title": "Part 6",
+              "zh": "家電、科技與詐騙防範",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "stranger",
                   "pos": "n.",
@@ -59156,7 +59436,7 @@
             {
               "id": "kj-b4-u3-1",
               "title": "Part 1",
-              "zh": "西式餐點",
+              "zh": "食物、餐點與感官描述",
               "color": "#E8604C",
               "words": [
                 {
@@ -59557,7 +59837,15 @@
                       "en": "She cut the ham into small pieces and added it to the fried rice."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u3-2",
+              "title": "Part 2",
+              "zh": "食物、餐點與感官描述",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "cheese",
                   "pos": "n.",
@@ -59671,15 +59959,7 @@
                       "en": "He marinated the pork overnight before grilling it."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u3-2",
-              "title": "Part 2",
-              "zh": "主食與麵包",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "bean soup",
                   "pos": "n.",
@@ -59907,7 +60187,15 @@
                       "en": "She gave her brother one of the buns."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u3-3",
+              "title": "Part 3",
+              "zh": "食物、餐點與感官描述",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "toast",
                   "pos": "n.",
@@ -60192,15 +60480,7 @@
                       "en": "This hotel's breakfast is the most generous meal I've ever had."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u3-3",
-              "title": "Part 3",
-              "zh": "感官與用餐",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "oil",
                   "pos": "n.",
@@ -60257,7 +60537,15 @@
                       "en": "He drizzled a bit of olive oil on the salad for flavor."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u3-4",
+              "title": "Part 4",
+              "zh": "食物、餐點與感官描述",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "sound",
                   "pos": "v./n.",
@@ -60603,7 +60891,15 @@
                       "en": "The teacher said the test scores would be announced soon."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u3-5",
+              "title": "Part 5",
+              "zh": "食物、餐點與感官描述",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "order",
                   "pos": "v./n.",
@@ -60777,15 +61073,7 @@
                       "en": "I get a little sleepy in weather like this."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u3-4",
-              "title": "Part 4",
-              "zh": "人際與提醒",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "notice",
                   "pos": "v.",
@@ -60956,7 +61244,15 @@
                       "en": "He doesn't like that shop; besides, the items aren't fresh."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u3-6",
+              "title": "Part 6",
+              "zh": "食物、餐點與感官描述",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "probably",
                   "pos": "adv.",
@@ -61313,7 +61609,7 @@
             {
               "id": "kj-b4-u4-1",
               "title": "Part 1",
-              "zh": "紮營與準備",
+              "zh": "露營、戶外活動與情緒表達",
               "color": "#E8604C",
               "words": [
                 {
@@ -61775,7 +62071,15 @@
                       "en": "She lay in bed reading all day."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u4-2",
+              "title": "Part 2",
+              "zh": "露營、戶外活動與情緒表達",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "grass",
                   "pos": "n.",
@@ -61832,15 +62136,7 @@
                       "en": "He fell asleep lying on the grass."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u4-2",
-              "title": "Part 2",
-              "zh": "夜晚露營",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "string lights",
                   "pos": "n.",
@@ -62239,7 +62535,15 @@
                       "en": "Although he was sick, he still did well."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u4-3",
+              "title": "Part 3",
+              "zh": "露營、戶外活動與情緒表達",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "loudly",
                   "pos": "adv.",
@@ -62353,15 +62657,7 @@
                       "en": "The car moved slowly because of the heavy rain."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u4-3",
-              "title": "Part 3",
-              "zh": "動作與經歷",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "gently",
                   "pos": "adv.",
@@ -62705,7 +63001,15 @@
                       "en": "She nearly tripped over her own dress on the stage."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u4-4",
+              "title": "Part 4",
+              "zh": "露營、戶外活動與情緒表達",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "experience",
                   "pos": "n./v.",
@@ -62877,15 +63181,7 @@
                       "en": "She always arrives last."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u4-4",
-              "title": "Part 4",
-              "zh": "情緒與意外",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "area",
                   "pos": "n.",
@@ -63113,7 +63409,15 @@
                       "en": "Something in the kitchen smells like it's burning."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u4-5",
+              "title": "Part 5",
+              "zh": "露營、戶外活動與情緒表達",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "unhappy",
                   "pos": "adj.",
@@ -63399,15 +63703,7 @@
                       "en": "She used a ruler to draw a neat line."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u4-5",
-              "title": "Part 5",
-              "zh": "表演與慶祝",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "laugh",
                   "pos": "v.",
@@ -63521,7 +63817,15 @@
                       "en": "Please tell me if anyone needs help."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u4-6",
+              "title": "Part 6",
+              "zh": "露營、戶外活動與情緒表達",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "else",
                   "pos": "adv.",
@@ -63934,7 +64238,7 @@
             {
               "id": "kj-b4-u5-1",
               "title": "Part 1",
-              "zh": "天災應變",
+              "zh": "天災、居家安全與意外",
               "color": "#E8604C",
               "words": [
                 {
@@ -64393,7 +64697,15 @@
                       "en": "They pulled the boat onto the shore together."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u5-2",
+              "title": "Part 2",
+              "zh": "天災、居家安全與意外",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "push",
                   "pos": "v.",
@@ -64450,15 +64762,7 @@
                       "en": "She pushed the alarm button to test it."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u5-2",
-              "title": "Part 2",
-              "zh": "危險與求助",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "rich",
                   "pos": "adj.",
@@ -64859,7 +65163,15 @@
                       "en": "Have you heard the news about the typhoon?"
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u5-3",
+              "title": "Part 3",
+              "zh": "天災、居家安全與意外",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "someone (somebody)",
                   "pos": "pron.",
@@ -64973,15 +65285,7 @@
                       "en": "That loud thunder sounded scary."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u5-3",
-              "title": "Part 3",
-              "zh": "意外與戲劇",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "fall / fell off",
                   "pos": "phr.",
@@ -65268,7 +65572,15 @@
                       "en": "This company is a leading business in this industry."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u5-4",
+              "title": "Part 4",
+              "zh": "天災、居家安全與意外",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "real-life",
                   "pos": "adj.",
@@ -65497,15 +65809,7 @@
                       "en": "He took this experience as an important lesson."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u5-4",
-              "title": "Part 4",
-              "zh": "數量與外觀",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "land",
                   "pos": "n./v.",
@@ -65678,7 +65982,15 @@
                       "en": "His English skills have grown a lot this year."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u5-5",
+              "title": "Part 5",
+              "zh": "天災、居家安全與意外",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "gray",
                   "pos": "adj./n.",
@@ -66022,15 +66334,7 @@
                       "en": "His visit surprised the whole family."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u5-5",
-              "title": "Part 5",
-              "zh": "居家物品",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "flood",
                   "pos": "v./n.",
@@ -66088,7 +66392,15 @@
                       "en": "This flood damaged several apartments."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u5-6",
+              "title": "Part 6",
+              "zh": "天災、居家安全與意外",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "apartment",
                   "pos": "n.",
@@ -66501,7 +66813,7 @@
             {
               "id": "kj-b4-u6-1",
               "title": "Part 1",
-              "zh": "生活用品",
+              "zh": "餐具、環保與生活態度",
               "color": "#E8604C",
               "words": [
                 {
@@ -66902,7 +67214,15 @@
                       "en": "The kids like to hop up and down the stairs."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u6-2",
+              "title": "Part 2",
+              "zh": "餐具、環保與生活態度",
+              "color": "#2D9CDB",
+              "words": [
                 {
                   "en": "instead of",
                   "pos": "prep.",
@@ -66959,15 +67279,7 @@
                       "en": "He chose to read a book instead of watching TV."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u6-2",
-              "title": "Part 2",
-              "zh": "媒體與職業",
-              "color": "#3B6E8F",
-              "words": [
+                },
                 {
                   "en": "jog",
                   "pos": "v.",
@@ -67309,7 +67621,15 @@
                       "en": "Don't let this small thing bother you for too long."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u6-3",
+              "title": "Part 3",
+              "zh": "餐具、環保與生活態度",
+              "color": "#4CAF7D",
+              "words": [
                 {
                   "en": "end up",
                   "pos": "phr.",
@@ -67423,15 +67743,7 @@
                       "en": "This documentary introduces the creatures living in the ocean."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u6-3",
-              "title": "Part 3",
-              "zh": "連接詞與轉折",
-              "color": "#4CAF7D",
-              "words": [
+                },
                 {
                   "en": "turtle",
                   "pos": "n.",
@@ -67717,7 +68029,15 @@
                       "en": "Though the car broke down, he still fixed it."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u6-4",
+              "title": "Part 4",
+              "zh": "餐具、環保與生活態度",
+              "color": "#B07CC6",
+              "words": [
                 {
                   "en": "break / broke down",
                   "pos": "phr.",
@@ -67891,15 +68211,7 @@
                       "en": "He feeds the turtles by the sea every weekend."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u6-4",
-              "title": "Part 4",
-              "zh": "動物與服務",
-              "color": "#B07CC6",
-              "words": [
+                },
                 {
                   "en": "baby",
                   "pos": "n.",
@@ -68127,7 +68439,15 @@
                       "en": "They are crazy about the service at that restaurant."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u6-5",
+              "title": "Part 5",
+              "zh": "餐具、環保與生活態度",
+              "color": "#F0A63A",
+              "words": [
                 {
                   "en": "service",
                   "pos": "n.",
@@ -68356,15 +68676,7 @@
                       "en": "This city has a serious garbage problem."
                     }
                   ]
-                }
-              ]
-            },
-            {
-              "id": "kj-b4-u6-5",
-              "title": "Part 5",
-              "zh": "選擇與可能性",
-              "color": "#E8604C",
-              "words": [
+                },
                 {
                   "en": "somewhere",
                   "pos": "adv.",
@@ -68478,7 +68790,15 @@
                       "en": "He entered his address on the form."
                     }
                   ]
-                },
+                }
+              ]
+            },
+            {
+              "id": "kj-b4-u6-6",
+              "title": "Part 6",
+              "zh": "餐具、環保與生活態度",
+              "color": "#2E8B8B",
+              "words": [
                 {
                   "en": "knife",
                   "pos": "n.",
