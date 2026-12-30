@@ -652,7 +652,12 @@ function FormsSpeaker({
     className: "forms-row"
   }, forms.map((f, i) => /*#__PURE__*/React.createElement("span", {
     className: "form-item",
-    key: f
+    // 用字串本身當 key 看似合理，但少數單字兩個型態剛好一樣（例如
+    // "cost / cost"：現在式/過去式同形），會變成兩個 key 重複的項目，
+    // React 遇到重複 key 時換頁切換單字會認錯該更新哪個節點，導致畫面
+    // 卡著上一題的字沒有真的換掉、疊在新單字旁邊。改成「索引＋字串」，
+    // 保證每個都是唯一的 key。
+    key: `${i}-${f}`
   }, /*#__PURE__*/React.createElement("span", {
     className: wordClassName
   }, f), ipaForms[i] && /*#__PURE__*/React.createElement("span", {
